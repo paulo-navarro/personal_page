@@ -20,6 +20,6 @@ services:
       dockerfile: Dockerfile
     image: personal_page_web:prod
     ports:
-      - '8080:80'
+      - '127.0.0.1:8080:80'   # só o nginx da VPS acessa
     profiles:
       - prod
